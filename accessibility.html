@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Accessible Web App</title>
+  <link rel="stylesheet" href="accessibility.css">
+</head>
+
+<body>
+
+<a class="skip" href="#main">Skip to main content</a>
+
+<header>
+  <h1>Accessible App</h1>
+</header>
+
+<nav aria-label="Main Navigation">
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#">Services</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+</nav>
+
+<main id="main">
+  <section>
+    <h2>Login Form</h2>
+
+    <form aria-label="Login Form">
+      <label for="email">Email</label>
+      <input id="email" type="email">
+
+      <label for="password">Password</label>
+      <input id="password" type="password">
+
+      <button type="submit">Login</button>
+    </form>
+  </section>
+
+  <section>
+    <h2>Accessible Buttons</h2>
+    <button aria-pressed="false">Toggle</button>
+  </section>
+</main>
+
+<footer>
+  <p>© 2025 Accessible App</p>
+</footer>
+
+</body>
+</html>

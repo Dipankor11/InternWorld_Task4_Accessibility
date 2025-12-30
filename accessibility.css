@@ -1,0 +1,25 @@
+body {
+  font-family: Arial;
+  line-height: 1.6;
+}
+
+.skip {
+  position: absolute;
+  left: -999px;
+}
+
+.skip:focus {
+  left: 10px;
+  background: yellow;
+}
+
+nav ul {
+  display: flex;
+  gap: 20px;
+}
+
+a:focus,
+button:focus,  
+input:focus {
+  outline: 3px solid blue;
+}
